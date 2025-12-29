@@ -1,0 +1,10 @@
+pkgout: .
+manifest: ./manifest.yml
+contentdir: ./content
+icon: ./icon.png
+
+compose_override:
+  services:
+    backend:
+      volumes:
+        - /data/playground/:/var/run/:ro
